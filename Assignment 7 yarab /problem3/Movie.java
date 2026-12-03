@@ -3,11 +3,7 @@ public class Movie {
     private String director;
     private double rating;
 
-    public Movie() {
-        this.movieTitle = "Untitled";
-        this.director = "Unknown";
-        this.rating = 0.0;
-    }
+
 
     public Movie(String movieTitle, String director, double rating) {
         this.movieTitle = movieTitle;
