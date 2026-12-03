@@ -3,11 +3,7 @@ public class Employee {
     private int employeeID;
     private double salary;
 
-    public Employee() {
-        this.employeeName = "Unknown";
-        this.employeeID = 0;
-        this.salary = 0.0;
-    }
+
 
     public Employee(String employeeName, int employeeID, double salary) {
         this.employeeName = employeeName;
